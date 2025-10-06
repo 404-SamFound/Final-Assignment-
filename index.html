@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Aarus Delight Cafe - Home</title>
+		<link rel="stylesheet" href="style.css" />
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+			rel="stylesheet"
+		/>
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<a href="#home" class="logo">Aarus Delight Cafe</a>
+				<nav>
+					<ul class="nav-links">
+						<li><a href="#home">Home</a></li>
+						<li><a href="#about">About Us</a></li>
+						<li><a href="#gallery">Gallery</a></li>
+						<li><a href="#contact">Contact Us</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section id="home" class="active">
+				<div class="hero">
+					<div class="hero-text">
+						<h1>Your Daily Dose of Delight</h1>
+						<p>
+							Where every bite is a story, and every moment is a
+							celebration. Planning an event? We cater!
+						</p>
+						<a href="#contact" class="btn"
+							>Inquire About Large Orders</a
+						>
+					</div>
+				</div>
+			</section>
+
+			<section id="about">
+				<div class="container content-section">
+					<h2>Our Story</h2>
+                    <div class="about-image-with-text">
+            <div class="about-text-left">
+					<p>
+						Our passion for Chinese cuisine stems from a love of
+						authentic flavors and time-honored recipes. Every dish
+						we create brings together the richness of tradition and
+						the excitement of innovation, delivering an
+						unforgettable experience with every bite. Experience the
+						essence of Chinese cuisine like never before. At Aaru's
+						Delight, we bring you dishes that capture the true
+						spirit of traditional Chinese flavors, meticulously
+						prepared to perfection.
+					</p>
+					<br />
+					<p>
+						Each dish is a harmonious blend of fresh ingredients,
+						bold spices, and time-honored cooking techniques,
+						ensuring a delightful culinary journey with every bite.
+						Whether it’s the richness of our stir-fries, the warmth
+						of our soups, or the crunch of our spring rolls, every
+						offering reflects our passion for authenticity and
+						quality. Indulge in the magic of Chinese flavors,
+						crafted with love and served with pride.
+					</p>
+                    </div>
+            <div class="about-image-right">
+                <img src="./Images/Screenshot 2025-10-06 222904 About.jpg" alt="Aarus Delight Cafe Masala Tea">
+            </div>
+        </div>
+				</div>
+			</section>
+
+			<section id="gallery">
+				<div class="container content-section">
+					<h2>Our Gallery</h2>
+					<p>
+						At Aaru's Delight, we take pride in offering a diverse menu designed to tantalize your taste buds.
+					</p>
+					<div class="gallery-grid">
+						<div class="gallery-item"><img src="./Images/unnamed 01.jpg" alt="Description"></div>
+                        <div class="gallery-item"><img src="./Images/2024-12-02 02.jpg" alt="Description"></div>
+                        <div class="gallery-item"><img src="./Images/unnamed 03.jpg" alt="Description"></div>
+                        <div class="gallery-item"><img src="./Images/04.jpg" alt="Description"></div>
+                        <div class="gallery-item"><img src="./Images/2024-12-09 05.jpg" alt="Description"></div>
+                        <div class="gallery-item"><img src="./Images/unnamed 06.jpg" alt="Description"></div>
+
+				
+					</div>
+				</div>
+			</section>
+
+			<section id="contact">
+				<div class="container content-section">
+					<h2>Get In Touch</h2>
+					<p>
+						For large orders, event catering, or any other
+						questions, please fill out the form below or contact us
+						directly.
+					</p>
+					<div class="contact-container">
+						<div class="contact-info">
+							<h3>Contact Information</h3>
+						
+							<p>
+								<strong>Phone:</strong><br />
+								+91-9171556530
+							</p>
+							<p>
+								<strong>Email:</strong><br />
+								AARUSDELIGHT@GMAIL.COM
+							</p>
+							<p>
+								<strong>Hours:</strong><br />
+								Mon - Fri: 1pm - 10pm<br />
+								Sat - Sun: 1pm - 11pm
+							</p>
+						</div>
+						<form id="inquiry-form">
+							<label for="name">Name:</label>
+							<input type="text" id="name" name="name" required />
+
+							<label for="email">Email:</label>
+							<input
+								type="email"
+								id="email"
+								name="email"
+								required
+							/>
+
+							<label for="phone">Phone (Optional):</label>
+							<input type="tel" id="phone" name="phone" />
+
+							<label for="message"
+								>Inquiry / Order Details:</label
+							>
+							<textarea
+								id="message"
+								name="message"
+								rows="6"
+								required
+							></textarea>
+
+							<button type="submit" class="btn">
+								Send Inquiry
+							</button>
+						</form>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<div class="container">
+				<p>&copy; 2025 Aarus Delight Cafe. All Rights Reserved.</p>
+			</div>
+		</footer>
+
+		<script src="script.js"></script>
+	</body>
+</html>

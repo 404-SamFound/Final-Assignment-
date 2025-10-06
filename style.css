@@ -1,0 +1,258 @@
+/* --- Global Styles & Variables --- */
+:root {
+    --primary-color: #6F4E37; /* Coffee Brown */
+    --secondary-color: #F5F5DC; /* Beige */
+    --accent-color: #E0A75E; /* Warm Gold */
+    --text-color: #333333;
+    --light-text-color: #FFFFFF;
+    --font-family: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+section {
+    display: none; /* Hide all sections by default */
+    padding: 60px 0;
+}
+
+section.active {
+    display: block; /* Show only the active section */
+}
+
+h1, h2 {
+    margin-bottom: 20px;
+    color: var(--primary-color);
+}
+
+/* --- Header & Navigation --- */
+header {
+    background-color: var(--light-text-color);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 70px;
+}
+
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: var(--accent-color);
+}
+
+/* --- Main Content --- */
+main {
+    padding-top: 70px; /* Offset for fixed header */
+}
+
+/* --- Hero Section --- */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('./Images/photo-1501339847302-ac426a4a7cbb.avif') no-repeat center center/cover;
+    height: calc(100vh - 70px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: var(--light-text-color);
+}
+
+.hero-text h1 {
+    font-size: 3.5rem;
+    color: var(--light-text-color);
+}
+
+.hero-text p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--light-text-color);
+    padding: 12px 25px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: var(--primary-color);
+}
+
+/* --- General Content Sections --- */
+.content-section {
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 5px;
+}
+
+#about, #gallery, #contact {
+    background-color: var(--secondary-color);
+}
+
+/* --- Gallery Section --- */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item.placeholder {
+    height: 250px;
+    background-color: #ccc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #555;
+    font-size: 1.2rem;
+    border-radius: 5px;
+}
+/* When you have images, use this class */
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* --- Contact Section --- */
+.contact-container {
+    display: flex;
+    gap: 40px;
+}
+
+.contact-info {
+    flex: 1;
+}
+.contact-info p {
+    margin-bottom: 15px;
+}
+
+#inquiry-form {
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+}
+
+#inquiry-form label {
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+#inquiry-form input,
+#inquiry-form textarea {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: var(--font-family);
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--primary-color);
+    color: var(--light-text-color);
+    text-align: center;
+    padding: 20px 0;
+}
+
+/* --- Responsive Design --- */
+@media (max-width: 768px) {
+    .nav-links {
+        display: none; /* Hide for mobile; JS will handle showing it */
+    }
+
+    .hero-text h1 {
+        font-size: 2.5rem;
+    }
+
+    .contact-container {
+        flex-direction: column;
+    }
+}
+/* --- About Section Image & Text Layout --- */
+.about-image-with-text {
+    display: flex;
+    gap: 40px; /* Space between text and image */
+    align-items: flex-start; /* Align items to the top */
+    margin-top: 30px; /* Space above this section */
+    margin-bottom: 30px; /* Space below this section */
+}
+
+.about-text-left {
+    flex: 2; /* Takes up more space for text */
+}
+
+.about-image-right {
+    flex: 1; /* Takes up less space for the image */
+    text-align: center; /* Center the image if it's smaller */
+}
+
+.about-image-right img {
+    max-width: 100%; /* Ensure image is responsive */
+    height: auto;
+    border-radius: 8px; /* Slightly rounded corners for the image */
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1); /* Subtle shadow for depth */
+}
+
+/* Responsive adjustments for mobile */
+@media (max-width: 768px) {
+    .about-image-with-text {
+        flex-direction: column; /* Stack vertically on small screens */
+        align-items: center; /* Center items when stacked */
+    }
+
+    .about-text-left,
+    .about-image-right {
+        flex: none; /* Remove flex sizing */
+        width: 100%; /* Take full width */
+    }
+}
